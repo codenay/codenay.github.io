@@ -8,21 +8,39 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "madrid match",
+          "title": "african cities sinking",
+          "searchVolume": "500+",
+          "startedAt": "2026-11-28T22:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "flashscore",
+          "searchVolume": "2000+",
+          "startedAt": "2026-11-28T21:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "real madrid vs deportivo alavés standings",
+          "searchVolume": "10000+",
+          "startedAt": "2026-11-28T21:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "live score",
           "searchVolume": "100+",
-          "startedAt": "2026-11-28T20:40:00Z",
+          "startedAt": "2026-11-28T21:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana women's national football team vs ecuador women's national football team standings",
+          "searchVolume": "1000+",
+          "startedAt": "2026-11-28T21:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "psg",
-          "searchVolume": "200+",
+          "searchVolume": "500+",
           "startedAt": "2026-11-28T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "real madrid match today",
-          "searchVolume": "1000+",
-          "startedAt": "2026-11-28T20:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
@@ -33,38 +51,20 @@
         },
         {
           "title": "psg vs lorient",
-          "searchVolume": "2000+",
+          "searchVolume": "5000+",
           "startedAt": "2026-11-28T19:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "real madrid vs alavés",
-          "searchVolume": "20000+",
+          "searchVolume": "50000+",
           "startedAt": "2026-11-28T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "inter vs genoa",
-          "searchVolume": "500+",
+          "searchVolume": "1000+",
           "startedAt": "2026-11-28T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "fifa u-17 world cup",
-          "searchVolume": "100+",
-          "startedAt": "2026-11-28T19:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "al-ahli vs al-taawoun",
-          "searchVolume": "200+",
-          "startedAt": "2026-11-28T18:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "málaga cf vs athletic bilbao standings",
-          "searchVolume": "200+",
-          "startedAt": "2026-11-28T18:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-11-28T20:54:33Z"
+  "generatedAt": "2026-11-29T02:03:33Z"
 }
