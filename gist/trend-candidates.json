@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "al-nassr vs al qadsiah",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-04T16:50:00Z",
+          "title": "sporting cp",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-04T21:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "galatasaray vs rizespor",
+          "title": "bayern munich",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-04T21:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "sporting vs marítimo",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-04T21:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "roma",
           "searchVolume": "500+",
-          "startedAt": "2026-12-04T16:30:00Z",
+          "startedAt": "2026-12-04T20:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "chantelle boye-hlorkah",
+          "title": "psg",
           "searchVolume": "200+",
-          "startedAt": "2026-12-04T16:20:00Z",
+          "startedAt": "2026-12-04T20:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "dstv",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-04T16:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "al-ahli vs al-faisaly",
+          "title": "club brugge vs beveren",
           "searchVolume": "200+",
-          "startedAt": "2026-12-04T15:30:00Z",
+          "startedAt": "2026-12-04T20:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "zira vs sabah",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-04T15:20:00Z",
+          "title": "sheffield united vs west ham",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-04T19:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "seasonal holidays",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-04T12:50:00Z",
+          "title": "al-nassr vs al-qadsiah fc standings",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-04T19:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "ghana",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-04T12:50:00Z",
+          "title": "alavés vs espanyol",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-04T19:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "arrest",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-04T12:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "emmanuel macron",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-04T11:30:00Z",
+          "title": "bologna vs roma",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-04T19:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-04T17:25:48Z"
+  "generatedAt": "2026-12-05T00:12:11Z"
 }
