@@ -8,9 +8,39 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "a",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-05T06:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "sheffield united vs west ham standings",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-05T06:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "hawks vs 76ers",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-05T02:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "efootball",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-05T00:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "sporting cp",
           "searchVolume": "200+",
           "startedAt": "2026-12-04T21:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "bayern munich vs sc paderborn 07 standings",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-04T21:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
@@ -21,7 +51,7 @@
         },
         {
           "title": "sporting vs marítimo",
-          "searchVolume": "200+",
+          "searchVolume": "500+",
           "startedAt": "2026-12-04T21:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -36,36 +66,6 @@
           "searchVolume": "200+",
           "startedAt": "2026-12-04T20:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "club brugge vs beveren",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-04T20:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "sheffield united vs west ham",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-04T19:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "al-nassr vs al-qadsiah fc standings",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-04T19:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "alavés vs espanyol",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-04T19:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "bologna vs roma",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-04T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-05T00:12:11Z"
+  "generatedAt": "2026-12-05T07:43:34Z"
 }
