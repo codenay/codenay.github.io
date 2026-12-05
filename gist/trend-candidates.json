@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "a",
+          "title": "rayo vs levante",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-05T16:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "lightning strike",
           "searchVolume": "200+",
-          "startedAt": "2026-12-05T06:50:00Z",
+          "startedAt": "2026-12-05T15:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "sheffield united vs west ham standings",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-05T06:10:00Z",
+          "title": "wolves vs southampton",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-05T15:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "hawks vs 76ers",
+          "title": "leverkusen vs mönchengladbach",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-05T15:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "sarkodie",
           "searchVolume": "200+",
-          "startedAt": "2026-12-05T02:30:00Z",
+          "startedAt": "2026-12-05T15:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "efootball",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-05T00:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "sporting cp",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-04T21:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "bayern munich vs sc paderborn 07 standings",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-04T21:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "bayern munich",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-04T21:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "sporting vs marítimo",
+          "title": "como",
           "searchVolume": "500+",
-          "startedAt": "2026-12-04T21:10:00Z",
+          "startedAt": "2026-12-05T15:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "roma",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-04T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "psg",
+          "title": "rb leipzig vs mainz",
           "searchVolume": "200+",
-          "startedAt": "2026-12-04T20:20:00Z",
+          "startedAt": "2026-12-05T14:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "bournemouth vs hull",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-05T14:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "premier league table",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-05T14:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "mining",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-05T14:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-05T07:43:34Z"
+  "generatedAt": "2026-12-05T16:36:37Z"
 }
