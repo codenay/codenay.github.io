@@ -8,8 +8,14 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "google",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-06T03:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "fc barcelona vs rc celta de vigo standings",
-          "searchVolume": "2000+",
+          "searchVolume": "5000+",
           "startedAt": "2026-12-05T22:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -20,14 +26,14 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "ghana black queens",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-05T20:50:00Z",
+          "title": "barca match today",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-05T21:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "nidal hasan",
-          "searchVolume": "100+",
+          "searchVolume": "200+",
           "startedAt": "2026-12-05T20:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -60,12 +66,6 @@
           "searchVolume": "20000+",
           "startedAt": "2026-12-05T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "twitch",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-05T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-05T22:50:49Z"
+  "generatedAt": "2026-12-06T03:56:10Z"
 }
