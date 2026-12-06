@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "osasuna vs elche",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-06T12:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "burnley vs preston",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-06T12:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "national drug law enforcement agency",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-06T12:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "genoa vs torino",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-06T11:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "oprah winfrey",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-06T09:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "frank amoakohene",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-06T09:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ukraine",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-06T08:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "marlyne barrett",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-06T07:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "google",
           "searchVolume": "100+",
           "startedAt": "2026-12-06T03:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "fc barcelona vs rc celta de vigo standings",
-          "searchVolume": "5000+",
-          "startedAt": "2026-12-05T22:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "barcelona match today",
+          "title": "curtis priem",
           "searchVolume": "1000+",
-          "startedAt": "2026-12-05T21:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "barca match today",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-05T21:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "nidal hasan",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-05T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "napoli vs lecce",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-05T19:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "lawsuit",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-05T19:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "az vs psv",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-05T19:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "brentford vs man city",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-05T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "barcelona vs celta",
-          "searchVolume": "20000+",
-          "startedAt": "2026-12-05T19:10:00Z",
+          "startedAt": "2026-12-06T01:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-06T03:56:10Z"
+  "generatedAt": "2026-12-06T13:28:11Z"
 }
