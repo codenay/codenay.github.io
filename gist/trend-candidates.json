@@ -8,8 +8,56 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "atlético madrid vs real betis standings",
+          "title": "electricity",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-07T12:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "troyes vs ol",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-07T12:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "danish fa michael essien ruling",
           "searchVolume": "2000+",
+          "startedAt": "2026-12-07T11:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "benjamin netanyahu",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-07T08:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ibrahim traoré",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-07T06:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "kobbie mainoo",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-07T06:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "agape gospel band",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-07T04:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "thunder vs lakers",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-07T04:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "atlético madrid vs real betis standings",
+          "searchVolume": "5000+",
           "startedAt": "2026-12-06T22:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -17,54 +65,6 @@
           "title": "marseille vs nice",
           "searchVolume": "100+",
           "startedAt": "2026-12-06T21:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "milan vs parma",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-06T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "atlético vs betis",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-06T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "2027 fifa women's world cup",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-06T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "gpl",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-06T18:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "soccer",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-06T17:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "schalke vs borussia dortmund standings",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-06T17:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "athletic bilbao vs real madrid standings",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-06T17:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "getafe vs valencia",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-06T17:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-07T02:53:20Z"
+  "generatedAt": "2026-12-07T13:20:21Z"
 }
