@@ -8,6 +8,18 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "atlético madrid vs real betis standings",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-06T22:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "marseille vs nice",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-06T21:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "milan vs parma",
           "searchVolume": "1000+",
           "startedAt": "2026-12-06T19:20:00Z",
@@ -15,13 +27,13 @@
         },
         {
           "title": "atlético vs betis",
-          "searchVolume": "5000+",
+          "searchVolume": "10000+",
           "startedAt": "2026-12-06T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "2027 fifa women's world cup",
-          "searchVolume": "1000+",
+          "searchVolume": "100+",
           "startedAt": "2026-12-06T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -51,20 +63,8 @@
         },
         {
           "title": "getafe vs valencia",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-06T17:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "kylian mbappé",
           "searchVolume": "1000+",
-          "startedAt": "2026-12-06T17:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "real madrid match",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-06T17:10:00Z",
+          "startedAt": "2026-12-06T17:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-06T21:29:53Z"
+  "generatedAt": "2026-12-07T02:53:20Z"
 }
