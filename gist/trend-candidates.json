@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "uefa champions league table",
+          "title": "enzo fernández",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-09T11:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "goldbod",
           "searchVolume": "200+",
-          "startedAt": "2026-12-08T21:50:00Z",
+          "startedAt": "2026-12-09T11:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana women's national football team",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-09T10:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "patrice motsepe",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-09T09:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "iran",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-09T08:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "children of blood and bone",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-09T07:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "accra airport passenger drop off rules",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-09T06:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "dstv",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-09T06:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ucl table",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-08T22:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "roma",
           "searchVolume": "100+",
           "startedAt": "2026-12-08T21:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "man u match today",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-08T21:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "bayern",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-08T21:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "galatasaray",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-08T21:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "psg",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-08T20:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "live",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-08T20:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "barcelona",
-          "searchVolume": "5000+",
-          "startedAt": "2026-12-08T20:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "live score",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-08T20:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "west ham vs middlesbrough",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-08T20:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-09T00:58:33Z"
+  "generatedAt": "2026-12-09T12:45:08Z"
 }
