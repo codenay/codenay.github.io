@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "exchange rate",
+          "title": "borussia dortmund vs fc augsburg standings",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-12T17:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "al nassr",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-12T17:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "saudi pro league",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-12T17:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "málaga vs barcelona",
+          "searchVolume": "10000+",
+          "startedAt": "2026-12-12T16:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "man city vs chelsea",
+          "searchVolume": "10000+",
+          "startedAt": "2026-12-12T16:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "sheffield united vs burnley",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-12T16:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "eyüpspor vs galatasaray",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-12T16:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "west ham vs bristol city",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-12T16:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "al-nassr vs al-shabab",
           "searchVolume": "2000+",
-          "startedAt": "2026-12-11T21:40:00Z",
+          "startedAt": "2026-12-12T15:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "udinese vs frosinone",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-11T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "hamburg vs schalke",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-11T20:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "humanoid robot",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-11T20:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "council",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-11T19:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "netflix",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-11T19:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "elche vs sevilla",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-11T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "everton vs arsenal",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-11T19:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "nigeria",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-11T18:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "data breach",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-11T18:50:00Z",
+          "title": "psg vs paris fc",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-12T15:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-12T02:52:20Z"
+  "generatedAt": "2026-12-12T18:08:16Z"
 }
