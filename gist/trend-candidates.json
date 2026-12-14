@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "bernardo silva",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-14T09:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghanaian cedi",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-14T08:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "gina rinehart",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-14T04:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "sarkodie",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-14T01:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ssc napoli vs ac milan standings",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-13T23:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "fc barcelona vs málaga cf",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-13T22:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "vinícius júnior",
           "searchVolume": "100+",
           "startedAt": "2026-12-13T22:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
+          "title": "fotmob",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-13T21:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "travel visa",
-          "searchVolume": "100+",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-13T21:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "ol vs marseille",
+          "title": "premier league standings",
           "searchVolume": "100+",
-          "startedAt": "2026-12-13T21:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "premier league table",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-13T21:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ajax vs cambuur",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-13T21:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "porto vs estrela amadora",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-13T20:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "usa vs jamaica",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-13T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "laliga games",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-13T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "real madrid – osasuna",
-          "searchVolume": "5000+",
-          "startedAt": "2026-12-13T20:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "werder vs leverkusen",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-13T19:30:00Z",
+          "startedAt": "2026-12-13T21:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-13T23:08:16Z"
+  "generatedAt": "2026-12-14T10:43:49Z"
 }
