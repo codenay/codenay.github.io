@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "new hampshire",
+          "title": "teacher",
           "searchVolume": "100+",
-          "startedAt": "2026-12-17T15:00:00Z",
+          "startedAt": "2026-12-17T20:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "lionel messi",
+          "title": "real ávila cf – real madrid",
           "searchVolume": "200+",
-          "startedAt": "2026-12-17T13:40:00Z",
+          "startedAt": "2026-12-17T20:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "charles iii",
+          "title": "ajax vs getafe",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T19:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "panathinaikos vs brighton",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-17T19:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "real ávila vs real madrid",
+          "searchVolume": "10000+",
+          "startedAt": "2026-12-17T19:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "fleetwood vs everton",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-17T19:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "residence permit",
           "searchVolume": "100+",
-          "startedAt": "2026-12-17T13:20:00Z",
+          "startedAt": "2026-12-17T19:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "diesel fuel",
+          "title": "leiria vs porto",
           "searchVolume": "500+",
-          "startedAt": "2026-12-17T12:10:00Z",
+          "startedAt": "2026-12-17T18:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "alejandro balde",
+          "title": "al hilal sfc vs abha club standings",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T18:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "folarin balogun",
           "searchVolume": "100+",
-          "startedAt": "2026-12-17T11:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ghana",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-17T11:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ghana ports and harbours authority",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-17T11:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "2030 fifa world cup",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-17T11:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "central provident fund",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-17T09:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "richard appiah otoo",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-17T09:20:00Z",
+          "startedAt": "2026-12-17T18:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-17T16:05:49Z"
+  "generatedAt": "2026-12-17T20:33:48Z"
 }
