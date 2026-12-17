@@ -8,6 +8,42 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "central provident fund",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-17T09:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "david beckham",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-17T09:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "donald trump",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-17T08:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "pape thiaw",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-17T06:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "kylian mbappé",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-17T06:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "timberwolves vs lakers",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T05:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "sporting vs atletico cp",
           "searchVolume": "200+",
           "startedAt": "2026-12-16T21:50:00Z",
@@ -27,44 +63,8 @@
         },
         {
           "title": "rayo majadahonda vs osasuna",
-          "searchVolume": "500+",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-16T20:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "roma vs real madrid",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-16T20:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "arosa vs atlético",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-16T19:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "inter vs arsenal",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-16T19:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "lamine camara",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-16T19:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "liverpool vs bournemouth",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-16T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "bayern vs barcelona",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-16T19:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-17T02:49:48Z"
+  "generatedAt": "2026-12-17T09:46:12Z"
 }
