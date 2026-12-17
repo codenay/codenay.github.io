@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "teacher",
+          "title": "football",
           "searchVolume": "100+",
+          "startedAt": "2026-12-17T21:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "real madrid match today",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-17T21:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "benfica vs tondela",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T21:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "oscar naasei",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T21:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "atalanta vs mjällby",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T20:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "teacher",
+          "searchVolume": "200+",
           "startedAt": "2026-12-17T20:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "real ávila cf – real madrid",
-          "searchVolume": "200+",
+          "searchVolume": "500+",
           "startedAt": "2026-12-17T20:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "ajax vs getafe",
-          "searchVolume": "200+",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-17T19:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "panathinaikos vs brighton",
-          "searchVolume": "1000+",
+          "searchVolume": "2000+",
           "startedAt": "2026-12-17T19:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "real ávila vs real madrid",
-          "searchVolume": "10000+",
+          "searchVolume": "20000+",
           "startedAt": "2026-12-17T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "fleetwood vs everton",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-17T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "residence permit",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-17T19:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "leiria vs porto",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-17T18:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "al hilal sfc vs abha club standings",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-17T18:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "folarin balogun",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-17T18:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-17T20:33:48Z"
+  "generatedAt": "2026-12-17T23:53:36Z"
 }
