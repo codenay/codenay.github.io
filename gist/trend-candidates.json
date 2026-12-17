@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "central provident fund",
+          "title": "new hampshire",
           "searchVolume": "100+",
+          "startedAt": "2026-12-17T15:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "lionel messi",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T13:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "charles iii",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-17T13:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "diesel fuel",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-17T12:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "alejandro balde",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-17T11:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T11:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana ports and harbours authority",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-17T11:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "2030 fifa world cup",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-17T11:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "central provident fund",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-17T09:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "david beckham",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-17T09:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "donald trump",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-17T08:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "pape thiaw",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-17T06:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "kylian mbappé",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-17T06:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "timberwolves vs lakers",
+          "title": "richard appiah otoo",
           "searchVolume": "200+",
-          "startedAt": "2026-12-17T05:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "sporting vs atletico cp",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-16T21:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "psv vs vitesse",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-16T20:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "napoli vs fiorentina",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-16T20:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "rayo majadahonda vs osasuna",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-16T20:10:00Z",
+          "startedAt": "2026-12-17T09:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-17T09:46:12Z"
+  "generatedAt": "2026-12-17T16:05:49Z"
 }
