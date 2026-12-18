@@ -8,6 +8,18 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "g20",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-18T09:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "mining",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-18T08:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "efootball 2027",
           "searchVolume": "100+",
           "startedAt": "2026-12-18T01:00:00Z",
@@ -26,15 +38,15 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "football",
+          "title": "doomsday release date",
           "searchVolume": "100+",
-          "startedAt": "2026-12-17T21:50:00Z",
+          "startedAt": "2026-12-17T22:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "real madrid match today",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-17T21:30:00Z",
+          "title": "football",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-17T21:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
@@ -45,26 +57,14 @@
         },
         {
           "title": "benfica vs tondela",
-          "searchVolume": "200+",
+          "searchVolume": "500+",
           "startedAt": "2026-12-17T21:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "atalanta vs mjällby",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-17T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "teacher",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-17T20:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "real ávila cf – real madrid",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-17T20:00:00Z",
+          "title": "real madrid",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-17T20:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-18T05:19:21Z"
+  "generatedAt": "2026-12-18T11:38:02Z"
 }
