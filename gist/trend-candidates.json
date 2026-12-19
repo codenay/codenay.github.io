@@ -8,6 +8,48 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "joão pedro",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-19T09:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "michigan",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-19T09:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "marvel avengers doomsday movie",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-19T08:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "achimota school",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-19T07:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "jj gabriel",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-19T06:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "apple",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-19T06:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "lionel messi",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-19T05:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "raptors vs warriors",
           "searchVolume": "100+",
           "startedAt": "2026-12-19T01:50:00Z",
@@ -15,7 +57,7 @@
         },
         {
           "title": "west african examinations council",
-          "searchVolume": "100+",
+          "searchVolume": "200+",
           "startedAt": "2026-12-18T23:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -23,48 +65,6 @@
           "title": "bayern munich vs sv werder bremen standings",
           "searchVolume": "2000+",
           "startedAt": "2026-12-18T22:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "west brom vs sheffield united",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-18T21:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "fuel",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-18T19:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "lecce vs inter",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-18T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "bayern vs werder",
-          "searchVolume": "5000+",
-          "startedAt": "2026-12-18T18:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "enzo maresca",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-18T18:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ghana premier league",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-18T18:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "nice vs toulouse",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-18T18:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-19T05:44:23Z"
+  "generatedAt": "2026-12-19T11:01:01Z"
 }
