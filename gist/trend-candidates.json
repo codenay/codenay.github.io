@@ -8,32 +8,56 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "fc barcelona vs real sociedad standings",
+          "searchVolume": "5000+",
+          "startedAt": "2026-12-19T22:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "rb leipzig vs borussia dortmund standings",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-19T20:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "saint-pierre milizac vs psg",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-19T19:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ac milan vs como 1907 standings",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-19T19:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "accra",
           "searchVolume": "200+",
           "startedAt": "2026-12-19T19:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "ac milan",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-19T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
           "title": "barcelona vs real sociedad",
-          "searchVolume": "5000+",
+          "searchVolume": "20000+",
           "startedAt": "2026-12-19T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "roma vs juventus",
-          "searchVolume": "500+",
+          "searchVolume": "2000+",
           "startedAt": "2026-12-19T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
+          "title": "ndc national elections",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-19T18:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "iran",
-          "searchVolume": "200+",
+          "searchVolume": "500+",
           "startedAt": "2026-12-19T18:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -41,30 +65,6 @@
           "title": "galatasaray",
           "searchVolume": "200+",
           "startedAt": "2026-12-19T18:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "rb leipzig vs dortmund",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-19T17:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "osasuna vs villarreal",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-19T17:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "liverpool vs spurs",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-19T16:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "milan vs como",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-19T16:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-19T19:49:33Z"
+  "generatedAt": "2026-12-19T23:00:00Z"
 }
