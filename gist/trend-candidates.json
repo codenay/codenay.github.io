@@ -8,6 +8,24 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "west african examinations council",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-18T23:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "bayern munich vs sv werder bremen standings",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-18T22:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "west brom vs sheffield united",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-18T21:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "fuel",
           "searchVolume": "200+",
           "startedAt": "2026-12-18T19:50:00Z",
@@ -15,13 +33,13 @@
         },
         {
           "title": "lecce vs inter",
-          "searchVolume": "1000+",
+          "searchVolume": "2000+",
           "startedAt": "2026-12-18T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "bayern vs werder",
-          "searchVolume": "2000+",
+          "searchVolume": "5000+",
           "startedAt": "2026-12-18T18:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -45,26 +63,8 @@
         },
         {
           "title": "frosinone vs lazio",
-          "searchVolume": "500+",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-18T17:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "kasımpaşa vs fenerbahçe",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-18T17:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "china",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-18T15:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "iran",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-18T15:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-18T21:08:30Z"
+  "generatedAt": "2026-12-19T00:28:30Z"
 }
