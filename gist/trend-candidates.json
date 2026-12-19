@@ -8,6 +8,12 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "raptors vs warriors",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-19T01:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "west african examinations council",
           "searchVolume": "100+",
           "startedAt": "2026-12-18T23:10:00Z",
@@ -15,7 +21,7 @@
         },
         {
           "title": "bayern munich vs sv werder bremen standings",
-          "searchVolume": "1000+",
+          "searchVolume": "2000+",
           "startedAt": "2026-12-18T22:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -60,12 +66,6 @@
           "searchVolume": "200+",
           "startedAt": "2026-12-18T18:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "frosinone vs lazio",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-18T17:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-19T00:28:30Z"
+  "generatedAt": "2026-12-19T05:44:23Z"
 }
