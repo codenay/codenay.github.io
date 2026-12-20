@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "sunderland vs palace",
+          "title": "getafe vs levante",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-20T18:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "rc celta de vigo vs atlético madrid",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-20T18:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ajax fc",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-20T17:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "medeama vs bibiani gold stars",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-20T17:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "alavés vs elche",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-20T17:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ajax",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-20T17:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "go ahead eagles vs ajax",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-20T17:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "chairman wontumi",
           "searchVolume": "1000+",
-          "startedAt": "2026-12-20T13:20:00Z",
+          "startedAt": "2026-12-20T17:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "nottm forest vs everton",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-20T13:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "brighton vs ipswich town",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-20T13:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "man city vs everton",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-20T13:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "rayo vs málaga",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-20T12:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "international student",
+          "title": "hainan",
           "searchVolume": "100+",
-          "startedAt": "2026-12-20T12:40:00Z",
+          "startedAt": "2026-12-20T17:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "chelsea f.c.",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-20T12:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "charlton vs arsenal",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-20T12:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ollie watkins",
+          "title": "swedru all blacks vs dreams",
           "searchVolume": "100+",
-          "startedAt": "2026-12-20T12:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "mtn 5g",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-20T12:10:00Z",
+          "startedAt": "2026-12-20T17:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-20T14:31:43Z"
+  "generatedAt": "2026-12-20T18:51:29Z"
 }
