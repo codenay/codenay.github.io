@@ -8,8 +8,20 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "west african senior school certificate examination",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-20T07:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ndc national elections 2026",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-19T23:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "fc barcelona vs real sociedad standings",
-          "searchVolume": "5000+",
+          "searchVolume": "10000+",
           "startedAt": "2026-12-19T22:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -27,13 +39,19 @@
         },
         {
           "title": "ac milan vs como 1907 standings",
-          "searchVolume": "500+",
+          "searchVolume": "200+",
           "startedAt": "2026-12-19T19:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "accra",
           "searchVolume": "200+",
+          "startedAt": "2026-12-19T19:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ac milan",
+          "searchVolume": "100+",
           "startedAt": "2026-12-19T19:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -48,24 +66,6 @@
           "searchVolume": "2000+",
           "startedAt": "2026-12-19T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ndc national elections",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-19T18:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "iran",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-19T18:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "galatasaray",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-19T18:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-20T01:54:57Z"
+  "generatedAt": "2026-12-20T08:07:47Z"
 }
