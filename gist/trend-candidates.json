@@ -9,13 +9,13 @@
       "items": [
         {
           "title": "deportivo de la coruna vs real madrid standings",
-          "searchVolume": "2000+",
+          "searchVolume": "10000+",
           "startedAt": "2026-12-20T22:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "bozoma saint john",
-          "searchVolume": "100+",
+          "searchVolume": "200+",
           "startedAt": "2026-12-20T21:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -32,21 +32,9 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "real madrid match today",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-20T21:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
           "title": "psv",
           "searchVolume": "200+",
           "startedAt": "2026-12-20T21:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "la liga",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-20T20:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
@@ -66,6 +54,18 @@
           "searchVolume": "200+",
           "startedAt": "2026-12-20T19:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "atalanta vs napoli",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-20T19:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "deportivo vs real madrid",
+          "searchVolume": "20000+",
+          "startedAt": "2026-12-20T19:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-20T22:21:41Z"
+  "generatedAt": "2026-12-21T01:33:39Z"
 }
