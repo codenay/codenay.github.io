@@ -8,6 +8,36 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "raphinha",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-21T06:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "carlos tevez",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-21T05:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "bucks vs warriors",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-21T05:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "marcus rashford",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-21T04:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "l",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-21T02:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "deportivo de la coruna vs real madrid standings",
           "searchVolume": "10000+",
           "startedAt": "2026-12-20T22:10:00Z",
@@ -20,9 +50,9 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "madrid match today",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-20T21:50:00Z",
+          "title": "madrid match",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-20T21:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
@@ -36,36 +66,6 @@
           "searchVolume": "200+",
           "startedAt": "2026-12-20T21:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "laliga games",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-20T20:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "deportivo alavés vs elche cf standings",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-20T20:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "psv vs pec zwolle",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-20T19:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "atalanta vs napoli",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-20T19:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "deportivo vs real madrid",
-          "searchVolume": "20000+",
-          "startedAt": "2026-12-20T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-21T01:33:39Z"
+  "generatedAt": "2026-12-21T07:54:32Z"
 }
