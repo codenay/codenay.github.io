@@ -8,6 +8,24 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "manchester city f.c.",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-22T06:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "price",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-22T06:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "efootball 2027",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-22T00:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "athletic bilbao vs real betis standings",
           "searchVolume": "500+",
           "startedAt": "2026-12-21T22:30:00Z",
@@ -20,8 +38,20 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "ghana voltaian basin exploration licences",
+          "title": "chelsea f.c. vs aston villa standings",
+          "searchVolume": "5000+",
+          "startedAt": "2026-12-21T22:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "premier league standings",
           "searchVolume": "100+",
+          "startedAt": "2026-12-21T22:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana voltaian basin exploration licences",
+          "searchVolume": "200+",
           "startedAt": "2026-12-21T22:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -32,39 +62,9 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "premier league",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-21T20:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "epl",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-21T20:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
           "title": "marc casadó",
           "searchVolume": "100+",
           "startedAt": "2026-12-21T20:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "athletic vs betis",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-21T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "julián alvarez",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-21T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "chelsea match today",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-21T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-22T00:32:52Z"
+  "generatedAt": "2026-12-22T07:03:01Z"
 }
