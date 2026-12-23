@@ -8,14 +8,50 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "al-ahli vs al-nassr",
+          "title": "sts",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-23T20:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "bypass",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-23T18:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "kwame governs agbodza",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-23T17:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "galatasaray vs muş 1984 muşspor",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-23T17:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "canada",
           "searchVolume": "500+",
+          "startedAt": "2026-12-23T16:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "traffic ticket",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-23T15:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "al-ahli vs al-nassr",
+          "searchVolume": "10000+",
           "startedAt": "2026-12-23T15:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "deportation",
-          "searchVolume": "500+",
+          "searchVolume": "2000+",
           "startedAt": "2026-12-23T15:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -30,42 +66,6 @@
           "searchVolume": "200+",
           "startedAt": "2026-12-23T12:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "jasmine m. jordan",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-23T12:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "kayla nicole",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-23T09:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "warriors vs mavericks",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-23T05:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "clint eastwood",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-23T04:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "christmas 2026",
-          "searchVolume": "20000+",
-          "startedAt": "2026-12-23T00:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "inter milan vs lazio",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-23T00:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-23T15:46:55Z"
+  "generatedAt": "2026-12-23T20:55:26Z"
 }
