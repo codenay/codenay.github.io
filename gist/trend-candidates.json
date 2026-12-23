@@ -8,14 +8,26 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "warriors vs mavericks",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-23T05:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "clint eastwood",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-23T04:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "christmas 2026",
-          "searchVolume": "1000+",
+          "searchVolume": "5000+",
           "startedAt": "2026-12-23T00:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "cagd december salary payment",
-          "searchVolume": "100+",
+          "searchVolume": "200+",
           "startedAt": "2026-12-22T23:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -29,6 +41,12 @@
           "title": "sporting cp",
           "searchVolume": "200+",
           "startedAt": "2026-12-22T21:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "inter milan",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-22T21:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
@@ -48,24 +66,6 @@
           "searchVolume": "5000+",
           "startedAt": "2026-12-22T19:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "barnet vs leicester city",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-22T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "travel visa",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-22T18:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "liverpool f.c.",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-22T17:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-23T01:23:17Z"
+  "generatedAt": "2026-12-23T07:51:24Z"
 }
