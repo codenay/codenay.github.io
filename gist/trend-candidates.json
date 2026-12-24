@@ -8,9 +8,27 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "norfund",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-23T21:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "météo demain",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-23T21:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "sts",
           "searchVolume": "100+",
           "startedAt": "2026-12-23T20:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "olympiacos vs aek",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-23T19:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
@@ -27,7 +45,7 @@
         },
         {
           "title": "galatasaray vs muş 1984 muşspor",
-          "searchVolume": "1000+",
+          "searchVolume": "2000+",
           "startedAt": "2026-12-23T17:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -39,7 +57,7 @@
         },
         {
           "title": "traffic ticket",
-          "searchVolume": "2000+",
+          "searchVolume": "5000+",
           "startedAt": "2026-12-23T15:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -47,24 +65,6 @@
           "title": "al-ahli vs al-nassr",
           "searchVolume": "10000+",
           "startedAt": "2026-12-23T15:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "deportation",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-23T15:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "forex factory",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-23T13:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "hanan abdul-wahab",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-23T12:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-23T20:55:26Z"
+  "generatedAt": "2026-12-24T01:27:42Z"
 }
