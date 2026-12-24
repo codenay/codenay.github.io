@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "ballon d'or",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-24T05:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "accra",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-24T05:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "luis enrique",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T04:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "norfund",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-23T21:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "météo demain",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-23T21:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "sts",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-23T20:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "olympiacos vs aek",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-23T19:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "bypass",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-23T18:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
           "title": "kwame governs agbodza",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-23T17:50:00Z",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-24T14:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "galatasaray vs muş 1984 muşspor",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-23T17:30:00Z",
+          "title": "david beckham",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T13:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "vinícius júnior",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-24T13:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana haiti play-off morocco",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T13:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "hull city a.f.c.",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-24T13:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "mzbel",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T12:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "raphinha",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-24T12:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "divorce",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T12:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana fa cup",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-24T10:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "darwin núñez",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-24T10:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-24T07:52:56Z"
+  "generatedAt": "2026-12-24T15:41:46Z"
 }
