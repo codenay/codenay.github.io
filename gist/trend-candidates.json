@@ -8,8 +8,50 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "jumanji open world",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T18:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "justice pwamang replaces baffoe-bonnie",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-24T18:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "trabzonspor vs sebat gençlikspor",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T18:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "richarlison",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-24T17:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "meiji factory ghana next year",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-24T17:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "burkina faso",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-24T16:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "s-400 missile system",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-24T15:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "kwame governs agbodza",
-          "searchVolume": "1000+",
+          "searchVolume": "2000+",
           "startedAt": "2026-12-24T14:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -21,50 +63,8 @@
         },
         {
           "title": "vinícius júnior",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T13:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ghana haiti play-off morocco",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-24T13:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "hull city a.f.c.",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T13:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "mzbel",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-24T12:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "raphinha",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-24T12:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "divorce",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-24T12:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ghana fa cup",
           "searchVolume": "1000+",
-          "startedAt": "2026-12-24T10:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "darwin núñez",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T10:00:00Z",
+          "startedAt": "2026-12-24T13:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-24T15:41:46Z"
+  "generatedAt": "2026-12-24T20:52:02Z"
 }
