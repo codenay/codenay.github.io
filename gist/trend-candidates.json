@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "jordan ayew",
+          "title": "soccer",
           "searchVolume": "100+",
+          "startedAt": "2026-12-25T15:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "lionel messi",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-25T13:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "2027 vehicle number plates rollout",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-25T13:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "chizzy alichi",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-25T12:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-25T09:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "divorce",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-25T09:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana haiti play-off morocco",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-25T09:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "jake paul",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-25T08:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "jordan ayew",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-25T07:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "dvla 2027 number plate rollout",
+          "title": "merry christmas wishes to my love",
           "searchVolume": "200+",
-          "startedAt": "2026-12-25T06:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "sbahle mpisane",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-25T00:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "twitch",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T23:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ben wallace",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T22:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "full moon supermoon",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T22:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "stonebwoy",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-24T21:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "christmas",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T21:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "christmas messages",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-24T20:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "weather tomorrow",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-24T20:50:00Z",
+          "startedAt": "2026-12-25T07:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-25T08:06:30Z"
+  "generatedAt": "2026-12-25T15:42:39Z"
 }
