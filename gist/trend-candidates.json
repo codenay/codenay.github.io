@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "soccer",
+          "title": "celtics vs heat",
           "searchVolume": "100+",
+          "startedAt": "2026-12-25T20:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "eden hazard",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-25T19:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "port city fc football vs swedru all blacks standings",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-25T19:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "burkina faso",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-25T19:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "homecoming",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-25T19:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "accra hearts of oak s.c.",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-25T17:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "rick ross",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-25T17:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "knicks vs spurs",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-25T17:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "soccer",
+          "searchVolume": "500+",
           "startedAt": "2026-12-25T15:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "lionel messi",
-          "searchVolume": "1000+",
+          "searchVolume": "2000+",
           "startedAt": "2026-12-25T13:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "2027 vehicle number plates rollout",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-25T13:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "chizzy alichi",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-25T12:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ghana",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-25T09:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "divorce",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-25T09:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ghana haiti play-off morocco",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-25T09:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "jake paul",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-25T08:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "jordan ayew",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-25T07:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "merry christmas wishes to my love",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-25T07:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-25T15:42:39Z"
+  "generatedAt": "2026-12-25T20:53:02Z"
 }
