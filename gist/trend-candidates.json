@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "jumanji open world",
+          "title": "twitch",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-24T23:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ben wallace",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-24T22:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "full moon supermoon",
           "searchVolume": "100+",
+          "startedAt": "2026-12-24T22:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "christmas",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T21:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "christmas messages",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-24T20:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "weather tomorrow",
+          "searchVolume": "10000+",
+          "startedAt": "2026-12-24T20:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "christmas songs",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T20:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "luis enrique barcelona",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-24T19:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "jumanji open world",
+          "searchVolume": "200+",
           "startedAt": "2026-12-24T18:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "justice pwamang replaces baffoe-bonnie",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-24T18:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "trabzonspor vs sebat gençlikspor",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-24T18:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "richarlison",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T17:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "meiji factory ghana next year",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-24T17:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "burkina faso",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-24T16:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "s-400 missile system",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-24T15:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "kwame governs agbodza",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-24T14:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "david beckham",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-24T13:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "vinícius júnior",
           "searchVolume": "1000+",
-          "startedAt": "2026-12-24T13:20:00Z",
+          "startedAt": "2026-12-24T18:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-24T20:52:02Z"
+  "generatedAt": "2026-12-25T01:18:45Z"
 }
