@@ -8,8 +8,32 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "weather",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-26T06:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "warriors vs nuggets",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-26T05:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "bimbo ademoye",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-26T02:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "clarence munyai",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-25T23:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "lakers vs 76ers",
-          "searchVolume": "500+",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-25T22:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -42,30 +66,6 @@
           "searchVolume": "200+",
           "startedAt": "2026-12-25T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "homecoming",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-25T19:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "cargo ship",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-25T18:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "accra hearts of oak s.c.",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-25T17:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "rick ross",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-25T17:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-26T01:09:54Z"
+  "generatedAt": "2026-12-26T07:15:56Z"
 }
