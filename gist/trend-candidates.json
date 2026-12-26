@@ -8,14 +8,50 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "weather tomorrow",
+          "searchVolume": "20000+",
+          "startedAt": "2026-12-26T20:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "al-nassr fc",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-26T19:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "newcastle vs man city",
+          "searchVolume": "20000+",
+          "startedAt": "2026-12-26T19:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "woman",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-26T18:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "snake",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-26T17:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "squishy",
-          "searchVolume": "100+",
+          "searchVolume": "200+",
           "startedAt": "2026-12-26T17:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
+          "title": "arrest",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-26T17:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "pygmy hippopotamus",
-          "searchVolume": "100+",
+          "searchVolume": "200+",
           "startedAt": "2026-12-26T17:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -27,44 +63,8 @@
         },
         {
           "title": "hull vs liverpool",
-          "searchVolume": "5000+",
-          "startedAt": "2026-12-26T16:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "west ham vs norwich city",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-26T15:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "vision vs asante kotoko",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-26T14:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "fulham vs brighton",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-26T14:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "everton vs sunderland",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-26T14:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ipswich town vs brentford",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-26T14:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "spurs vs bournemouth",
           "searchVolume": "10000+",
-          "startedAt": "2026-12-26T14:10:00Z",
+          "startedAt": "2026-12-26T16:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-26T18:52:35Z"
+  "generatedAt": "2026-12-26T22:46:46Z"
 }
