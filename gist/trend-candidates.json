@@ -8,20 +8,38 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "premier league standings",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-27T18:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "palace vs arsenal",
+          "searchVolume": "10000+",
+          "startedAt": "2026-12-27T18:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "bechem united vs medeama",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-27T16:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "joão pedro",
-          "searchVolume": "100+",
+          "searchVolume": "500+",
           "startedAt": "2026-12-27T16:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "man utd vs nottm forest",
-          "searchVolume": "2000+",
+          "searchVolume": "20000+",
           "startedAt": "2026-12-27T15:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "al-nassr vs al wasl",
-          "searchVolume": "2000+",
+          "searchVolume": "10000+",
           "startedAt": "2026-12-27T15:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -39,32 +57,14 @@
         },
         {
           "title": "car",
-          "searchVolume": "200+",
+          "searchVolume": "500+",
           "startedAt": "2026-12-27T13:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "jorge jesus",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-27T10:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "ibrahim rabbaj",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-27T09:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "asante kotoko",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-27T09:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "accra",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-27T06:10:00Z",
+          "title": "denzel dumfries",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-27T12:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-27T16:09:07Z"
+  "generatedAt": "2026-12-27T20:39:37Z"
 }
