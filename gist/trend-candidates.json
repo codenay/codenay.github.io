@@ -45,7 +45,7 @@
         },
         {
           "title": "arrest",
-          "searchVolume": "200+",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-26T17:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-27T01:57:28Z"
+  "generatedAt": "2026-12-27T08:48:11Z"
 }
