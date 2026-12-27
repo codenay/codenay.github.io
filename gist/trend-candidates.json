@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "weather tomorrow",
-          "searchVolume": "5000+",
-          "startedAt": "2026-12-26T20:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "al-nassr fc",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-26T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "newcastle vs man city",
-          "searchVolume": "20000+",
-          "startedAt": "2026-12-26T19:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "woman",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-26T18:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "snake",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-26T17:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "squishy",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-26T17:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "arrest",
-          "searchVolume": "1000+",
-          "startedAt": "2026-12-26T17:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "pygmy hippopotamus",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-26T17:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "wolves vs swansea",
+          "title": "joão pedro",
           "searchVolume": "100+",
-          "startedAt": "2026-12-26T16:50:00Z",
+          "startedAt": "2026-12-27T16:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "hull vs liverpool",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-26T16:40:00Z",
+          "title": "man utd vs nottm forest",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-27T15:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "al-nassr vs al wasl",
+          "searchVolume": "2000+",
+          "startedAt": "2026-12-27T15:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "india vs sri lanka",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-27T14:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "coventry vs chelsea",
+          "searchVolume": "20000+",
+          "startedAt": "2026-12-27T13:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "car",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-27T13:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "jorge jesus",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-27T10:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ibrahim rabbaj",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-27T09:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "asante kotoko",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-27T09:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "accra",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-27T06:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-27T08:48:11Z"
+  "generatedAt": "2026-12-27T16:09:07Z"
 }
