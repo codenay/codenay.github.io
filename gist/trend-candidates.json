@@ -8,14 +8,44 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "premier league standings",
+          "title": "rockets vs thunder",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-27T22:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "premier league games",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-27T21:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "pastor bolaji idowu",
           "searchVolume": "200+",
+          "startedAt": "2026-12-27T20:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "al-nassr vs al wasl f.c. standings",
+          "searchVolume": "10000+",
+          "startedAt": "2026-12-27T18:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "accra hearts of oak s.c. vs ashanti gold sc standings",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-27T18:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "premier league standings",
+          "searchVolume": "500+",
           "startedAt": "2026-12-27T18:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "palace vs arsenal",
-          "searchVolume": "10000+",
+          "searchVolume": "20000+",
           "startedAt": "2026-12-27T18:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -27,44 +57,14 @@
         },
         {
           "title": "joão pedro",
-          "searchVolume": "500+",
+          "searchVolume": "1000+",
           "startedAt": "2026-12-27T16:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "man utd vs nottm forest",
-          "searchVolume": "20000+",
-          "startedAt": "2026-12-27T15:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "al-nassr vs al wasl",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-27T15:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "india vs sri lanka",
+          "title": "detty rave",
           "searchVolume": "100+",
-          "startedAt": "2026-12-27T14:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "coventry vs chelsea",
-          "searchVolume": "20000+",
-          "startedAt": "2026-12-27T13:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "car",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-27T13:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "denzel dumfries",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-27T12:10:00Z",
+          "startedAt": "2026-12-27T16:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-27T20:39:37Z"
+  "generatedAt": "2026-12-28T00:17:21Z"
 }
