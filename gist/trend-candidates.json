@@ -8,6 +8,18 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "benjamin netanyahu",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-29T09:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "nigerian movies",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-29T02:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "weather tomorrow",
           "searchVolume": "10000+",
           "startedAt": "2026-12-28T20:50:00Z",
@@ -15,7 +27,7 @@
         },
         {
           "title": "herman mashaba",
-          "searchVolume": "1000+",
+          "searchVolume": "5000+",
           "startedAt": "2026-12-28T20:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -32,12 +44,6 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "globe soccer awards 2026",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-28T18:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
           "title": "squishy",
           "searchVolume": "200+",
           "startedAt": "2026-12-28T18:50:00Z",
@@ -50,21 +56,15 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
+          "title": "globe soccer awards",
+          "searchVolume": "1000+",
+          "startedAt": "2026-12-28T18:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "smuggling",
           "searchVolume": "1000+",
           "startedAt": "2026-12-28T17:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "cuban",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-28T16:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "currency",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-28T16:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-29T01:52:06Z"
+  "generatedAt": "2026-12-29T09:32:09Z"
 }
