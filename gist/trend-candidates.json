@@ -8,6 +8,36 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "hi",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-30T00:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "erling haaland",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-29T22:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "epl table",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-29T22:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "tottenham vs brighton & hove albion f.c. standings",
+          "searchVolume": "10000+",
+          "startedAt": "2026-12-29T21:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "hull city vs leeds united f.c. standings",
+          "searchVolume": "5000+",
+          "startedAt": "2026-12-29T21:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "watford vs wolves",
           "searchVolume": "100+",
           "startedAt": "2026-12-29T21:10:00Z",
@@ -36,36 +66,6 @@
           "searchVolume": "20000+",
           "startedAt": "2026-12-29T19:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "wwe raw results",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-29T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "wrexham vs blackburn rovers",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-29T19:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "transfermarkt",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-29T19:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "farm",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-29T19:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "spurs vs brighton",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-29T18:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-29T22:50:47Z"
+  "generatedAt": "2026-12-30T03:30:32Z"
 }
