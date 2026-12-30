@@ -8,9 +8,45 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "vehicle registration plate",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-30T07:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "lakers vs rockets",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-30T06:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "court order",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-30T04:10:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghanaian cedi",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-30T03:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "hi",
           "searchVolume": "100+",
           "startedAt": "2026-12-30T00:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "mahama increases service allowance ghana",
+          "searchVolume": "5000+",
+          "startedAt": "2026-12-29T23:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "premier league table",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-29T22:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
@@ -20,51 +56,15 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "epl table",
+          "title": "diesel cost trends africa 2026",
           "searchVolume": "200+",
-          "startedAt": "2026-12-29T22:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "tottenham vs brighton & hove albion f.c. standings",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-29T21:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "hull city vs leeds united f.c. standings",
-          "searchVolume": "5000+",
-          "startedAt": "2026-12-29T21:40:00Z",
+          "startedAt": "2026-12-29T21:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "watford vs wolves",
           "searchVolume": "100+",
           "startedAt": "2026-12-29T21:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "benfica vs sporting",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-29T21:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "southampton vs west ham",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-29T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "premier league standings",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-29T20:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "everton vs man city",
-          "searchVolume": "20000+",
-          "startedAt": "2026-12-29T19:20:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-30T03:30:32Z"
+  "generatedAt": "2026-12-30T11:16:14Z"
 }
