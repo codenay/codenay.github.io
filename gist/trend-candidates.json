@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "happy new year 2027",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-31T18:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "hornets vs spurs",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-31T18:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "jj gabriel",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-31T18:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "car",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-31T17:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "al-ittihad vs al-taawoun",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-31T17:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "max dowman",
+          "searchVolume": "200+",
+          "startedAt": "2026-12-31T17:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "styrofoam",
+          "searchVolume": "500+",
+          "startedAt": "2026-12-31T14:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "bank",
           "searchVolume": "100+",
           "startedAt": "2026-12-31T13:30:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "new acting gpha director-general",
+          "title": "ghanaweb.com",
+          "searchVolume": "100+",
+          "startedAt": "2026-12-31T13:20:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "new year's eve 2027",
           "searchVolume": "200+",
-          "startedAt": "2026-12-31T10:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "warriors vs rockets",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-31T05:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "new year's eve",
-          "searchVolume": "10000+",
-          "startedAt": "2026-12-31T00:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "aston villa vs liverpool f.c. standings",
-          "searchVolume": "5000+",
-          "startedAt": "2026-12-30T22:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "crystal palace f.c. vs afc bournemouth standings",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-30T21:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "fulham f.c. vs arsenal f.c. standings",
-          "searchVolume": "20000+",
-          "startedAt": "2026-12-30T21:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "pl",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-30T20:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "epl table",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-30T20:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "premier league table",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-30T19:50:00Z",
+          "startedAt": "2026-12-31T11:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2026-12-31T14:54:19Z"
+  "generatedAt": "2026-12-31T21:23:13Z"
 }
