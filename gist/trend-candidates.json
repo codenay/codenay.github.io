@@ -8,63 +8,63 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
-          "title": "pelicans vs lakers",
+          "title": "fuel",
           "searchVolume": "100+",
+          "startedAt": "2027-01-01T09:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "alex ferguson",
+          "searchVolume": "500+",
+          "startedAt": "2027-01-01T07:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "elon musk",
+          "searchVolume": "200+",
+          "startedAt": "2027-01-01T06:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "bank",
+          "searchVolume": "100+",
+          "startedAt": "2027-01-01T06:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "nigeria vice president",
+          "searchVolume": "100+",
+          "startedAt": "2027-01-01T05:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "pelicans vs lakers",
+          "searchVolume": "200+",
           "startedAt": "2027-01-01T02:00:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
+          "title": "new year wishes 2027",
+          "searchVolume": "200+",
+          "startedAt": "2027-01-01T01:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "nollywood",
+          "searchVolume": "100+",
+          "startedAt": "2027-01-01T00:30:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "new year's day",
-          "searchVolume": "2000+",
+          "searchVolume": "5000+",
           "startedAt": "2027-01-01T00:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "new year message to my love",
-          "searchVolume": "500+",
-          "startedAt": "2027-01-01T00:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "time",
+          "title": "new year",
           "searchVolume": "200+",
-          "startedAt": "2026-12-31T23:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "timberwolves vs nuggets",
-          "searchVolume": "100+",
-          "startedAt": "2026-12-31T23:00:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "happy new year",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-31T22:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "new year message",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-31T22:10:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "happy new year 2027",
-          "searchVolume": "2000+",
-          "startedAt": "2026-12-31T18:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "hornets vs spurs",
-          "searchVolume": "200+",
-          "startedAt": "2026-12-31T18:40:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "jj gabriel",
-          "searchVolume": "500+",
-          "startedAt": "2026-12-31T18:20:00Z",
+          "startedAt": "2026-12-31T23:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2027-01-01T02:09:20Z"
+  "generatedAt": "2027-01-01T09:44:38Z"
 }
