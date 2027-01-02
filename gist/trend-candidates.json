@@ -8,6 +8,12 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "wizards vs spurs",
+          "searchVolume": "200+",
+          "startedAt": "2027-01-01T22:50:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "météo demain",
           "searchVolume": "100+",
           "startedAt": "2027-01-01T21:20:00Z",
@@ -27,13 +33,13 @@
         },
         {
           "title": "leeds vs everton",
-          "searchVolume": "5000+",
+          "searchVolume": "10000+",
           "startedAt": "2027-01-01T19:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
           "title": "prophecy",
-          "searchVolume": "1000+",
+          "searchVolume": "2000+",
           "startedAt": "2027-01-01T18:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -60,12 +66,6 @@
           "searchVolume": "500+",
           "startedAt": "2027-01-01T17:10:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "lamine camara",
-          "searchVolume": "200+",
-          "startedAt": "2027-01-01T16:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
     },
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2027-01-01T22:54:51Z"
+  "generatedAt": "2027-01-02T03:28:23Z"
 }
