@@ -8,6 +8,24 @@
       "url": "https://trends.google.com/trending/rss?geo=GH",
       "items": [
         {
+          "title": "mahama 2027 infrastructure projects",
+          "searchVolume": "200+",
+          "startedAt": "2027-01-02T07:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "myles lewis-skelly",
+          "searchVolume": "100+",
+          "startedAt": "2027-01-02T06:40:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
+          "title": "ghana",
+          "searchVolume": "1000+",
+          "startedAt": "2027-01-02T06:00:00Z",
+          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
+        },
+        {
           "title": "wizards vs spurs",
           "searchVolume": "200+",
           "startedAt": "2027-01-01T22:50:00Z",
@@ -21,7 +39,7 @@
         },
         {
           "title": "arthur sales",
-          "searchVolume": "200+",
+          "searchVolume": "500+",
           "startedAt": "2027-01-01T20:50:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
@@ -44,27 +62,9 @@
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         },
         {
-          "title": "misuzulu zulu",
-          "searchVolume": "500+",
-          "startedAt": "2027-01-01T17:50:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "burnley vs sheffield united",
-          "searchVolume": "1000+",
-          "startedAt": "2027-01-01T17:30:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "andoni iraola",
-          "searchVolume": "200+",
-          "startedAt": "2027-01-01T17:20:00Z",
-          "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
-        },
-        {
-          "title": "mauricio pochettino",
-          "searchVolume": "500+",
-          "startedAt": "2027-01-01T17:10:00Z",
+          "title": "al-nassr vs al hilal sfc standings",
+          "searchVolume": "10000+",
+          "startedAt": "2027-01-01T18:40:00Z",
           "sourceURL": "https://trends.google.com/trending/rss?geo=GH"
         }
       ]
@@ -77,5 +77,5 @@
       "items": []
     }
   ],
-  "generatedAt": "2027-01-02T03:28:23Z"
+  "generatedAt": "2027-01-02T10:50:52Z"
 }
